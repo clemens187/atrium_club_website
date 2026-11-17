@@ -24,18 +24,6 @@
 
 const UPCOMING_EVENTS = [
   {
-    id: "2026-11-14-ki-disco-fox-night",
-    title: "KI Disco-Fox Night",
-    date: "14.11.2026",
-    dateSort: "2026-11-14",
-    time: "21:00 Uhr",
-    dj: "DJ SCHMUCKI",
-    tag: "Disco-Fox",
-    poster: "events/20261114_ki_disco_fox_night.webp",
-    description: "🪩🔥 **KI DISCO-FOX NIGHT im ATRIUM CLUB!** 🔥🪩\n\n💃🕺 Tanzschuhe an und ab auf die Tanzfläche! Am **Samstag, 14. November**, heißt es bei uns: Fox tanzen, feiern und die Nacht genießen! 🎶❤️\n\n🎧 **DJ SCHMUCK** sorgt für den perfekten Sound und jede Menge Disco-Fox-Vibes! 🔥\n\n📅 **Samstag, 14.11.**\n\n🕘 Beginn: 21:00 Uhr\n\n📍 Atrium Club – Neuer Markt 18, 3910 Zwettl\n\n🎟️ Kein Vorverkauf – Abendkasse\n\nSchnapp dir deine Tanzpartnerin oder deinen Tanzpartner und feiere mit uns eine unvergessliche Partynacht! 🥳✨\n\n👉 **Markiere deine Tanzcrew und sei dabei!** 💥",
-    ticketLink: ""
-  },
-  {
     id: "2026-11-28-disco-dance-night",
     title: "DISCO-DANCE NIGHT",
     date: "28.11.2026",
@@ -43,7 +31,7 @@ const UPCOMING_EVENTS = [
     time: "21:00 Uhr",
     dj: "DJ NIKVANP.",
     tag: "Disco-Dance Night",
-    poster: "events/20261128_disco_Dance_night.webp",
+    poster: "events/20261128_disco_dance_night.webp",
     description: "🪩🔥 DISCO-DANCE NIGHT im ATRIUM CLUB! 🔥💃\n\nDie Tanzfläche ruft und wir liefern den passenden Sound! 🎶✨\n\nAm Samstag, 28. November, verwandelt sich das Atrium wieder in die heißeste Partylocation in Zwettl! ❤️‍🔥\n\n🎧 DJ NIKVANP. sorgt für coole Beats, volle Tanzflächen und beste Partystimmung bis in die Nacht! 🕺\n\n📅 Samstag, 28.11.\n\n🕘 Ab 21:00 Uhr\n\n📍 Atrium Club – Neuer Markt 18, 3910 Zwettl\n\n🎟️ Kein Vorverkauf – Abendkasse\n\n🍹 BAR geöffnet!\n\nSchnappt euch eure Freunde, lasst den Alltag hinter euch und feiert mit uns eine unvergessliche Disco-Nacht! 🥳\n\n🔥 Wer ist bereit für eine volle Tanzfläche?",
     ticketLink: ""
   },
@@ -62,6 +50,18 @@ const UPCOMING_EVENTS = [
 ];
 
 const PAST_EVENTS = [
+  {
+    id: "2026-11-14-ki-disco-fox-night",
+    title: "KI Disco-Fox Night",
+    date: "14.11.2026",
+    dateSort: "2026-11-14",
+    time: "21:00 Uhr",
+    dj: "DJ SCHMUCKI",
+    tag: "Disco-Fox",
+    poster: "events/20261114_ki_disco_fox_night.webp",
+    description: "🪩🔥 **KI DISCO-FOX NIGHT im ATRIUM CLUB!** 🔥🪩\n\n💃🕺 Tanzschuhe an und ab auf die Tanzfläche! Am **Samstag, 14. November**, heißt es bei uns: Fox tanzen, feiern und die Nacht genießen! 🎶❤️\n\n🎧 **DJ SCHMUCK** sorgt für den perfekten Sound und jede Menge Disco-Fox-Vibes! 🔥\n\n📅 **Samstag, 14.11.**\n\n🕘 Beginn: 21:00 Uhr\n\n📍 Atrium Club – Neuer Markt 18, 3910 Zwettl\n\n🎟️ Kein Vorverkauf – Abendkasse\n\nSchnapp dir deine Tanzpartnerin oder deinen Tanzpartner und feiere mit uns eine unvergessliche Partynacht! 🥳✨\n\n👉 **Markiere deine Tanzcrew und sei dabei!** 💥",
+    ticketLink: ""
+  },
   {
     id: "2026-10-10-oktoberfest",
     title: "Schlager-Disco + FOX-Nacht",
