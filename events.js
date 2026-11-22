@@ -46,6 +46,18 @@ const UPCOMING_EVENTS = [
     poster: "events/20261205_krampus_event.webp",
     description: "😈🔥 ER IST WIEDER HIER – KRAMPUS & DJ π IM ATRIUM CLUB! 🔥😈\n\nDer Krampus ist los und diesmal wird nicht nur erschreckt, sondern ordentlich gefeiert! 👹🪩\n\nAm Samstag, 05. Dezember, erwartet euch eine höllisch gute Partynacht mit heißen Sounds und jeder Menge Stimmung! 🔥\n\n🎧 DJ π sorgt für den richtigen Sound beim legendären FRÖSCHL – EXIL – REVIVAL! ❤️‍🔥\n\n📅 Samstag, 05.12.2026\n\n🕘 Ab 21:00 Uhr\n\n📍 Atrium Club – Neuer Markt 18, 3910 Zwettl\n\n🎟️ Abendkasse – BAR\n\n👹 Seid dabei, wenn der Krampus das Atrium übernimmt!\n\nMarkiert eure Freunde, schnappt euch eure Partycrew und macht euch bereit für eine legendäre Nacht! 😈🍻\n\nWER IST DABEI?! 🔥",
     ticketLink: ""
+  },
+  {
+    id: "2026-12-26-christmas-night",
+    title: "Christmas Night",
+    date: "26.12.2026",
+    dateSort: "2026-12-26",
+    time: "21:00 Uhr",
+    dj: "DJ MDP",
+    tag: "Christmas",
+    poster: "events/20261226_christmas_night.webp",
+    description: "🎄 CHRISTMAS NIGHT im ATRIUM 🎅🔥\n\nWeihnachtsstimmung trifft auf fette Beats und eine unvergessliche Partynacht! 🪩🎶\n\nAm 26.12. feiern wir gemeinsam Weihnachten, aber statt gemütlich auf der Couch gibt's bei uns die volle Ladung Nightlife! ❤️‍🔥\n\n🍹 FREE DRINK für die ersten 50 Gäste bis 22:00 Uhr!\n\n🎧 Sound by MDP\n\n🔞 16+ | Einlass ab 21:00 Uhr\n\n🎟️ Abendkassa\n\n📍 ATRIUM Club - Neuer Markt 18, 3910 Zwettl\n\n✨ Gather your friends, dress up & celebrate Christmas with us!\n\nGOOD VIBES. ALL NIGHT LONG. 🔥",
+    ticketLink: ""
   }
 ];
 
