@@ -48,6 +48,18 @@ const UPCOMING_EVENTS = [
     ticketLink: ""
   },
   {
+    id: "2026-12-12-white-girl-music",
+    title: "White Girl Music",
+    date: "12.12.2026",
+    dateSort: "2026-12-12",
+    time: "21:00 Uhr",
+    dj: "DJ WAVEXX",
+    tag: "2010er",
+    poster: "events/20261212_white_girl_music_v4.webp",
+    description: "🔥 WHITE GIRL MUSIC – 2010s EDITION 💖\n\nDie Hits, die jeder kennt, die Songs, die jeder mitsingt und die Nächte, die unvergesslich bleiben! 🎶✨\n\nAm 12.12. feiern wir im ATRIUM ZWETTL eine legendäre Partynacht ganz im Zeichen der 2010er! Von Pop-Hits über absolute Ohrwürmer bis zu den größten Throwbacks! Hier bleibt garantiert niemand still! 💃🕺\n\n🎧 Sound by WAVEXX\n\n🎵 Die besten Pop-Hits & 2010er Classics\n\n📅 Samstag, 12. Dezember\n\n🕘 Einlass ab 21:00 Uhr\n\n🔞 Einlass ab 16+\n\n📍 ATRIUM Club – Neuer Markt 18, 3910 Zwettl\n\nSchnapp dir deine Freunde, sing mit, tanz mit und feier mit uns zurück in die 2010er! 🪩🔥\n\nWHO RUNS THE NIGHT? WE DO! 💗",
+    ticketLink: ""
+  },
+  {
     id: "2026-12-26-christmas-night",
     title: "Christmas Night",
     date: "26.12.2026",
