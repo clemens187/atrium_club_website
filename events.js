@@ -24,18 +24,6 @@
 
 const UPCOMING_EVENTS = [
   {
-    id: "2026-12-05-krampus",
-    title: "Fröschl-Exil-Revival",
-    date: "05.12.2026",
-    dateSort: "2026-12-05",
-    time: "21:00 Uhr",
-    dj: "DJ π",
-    tag: "Krampus",
-    poster: "events/20261205_krampus_event.webp",
-    description: "😈🔥 ER IST WIEDER HIER – KRAMPUS & DJ π IM ATRIUM CLUB! 🔥😈\n\nDer Krampus ist los und diesmal wird nicht nur erschreckt, sondern ordentlich gefeiert! 👹🪩\n\nAm Samstag, 05. Dezember, erwartet euch eine höllisch gute Partynacht mit heißen Sounds und jeder Menge Stimmung! 🔥\n\n🎧 DJ π sorgt für den richtigen Sound beim legendären FRÖSCHL – EXIL – REVIVAL! ❤️‍🔥\n\n📅 Samstag, 05.12.2026\n\n🕘 Ab 21:00 Uhr\n\n📍 Atrium Club – Neuer Markt 18, 3910 Zwettl\n\n🎟️ Abendkasse – BAR\n\n👹 Seid dabei, wenn der Krampus das Atrium übernimmt!\n\nMarkiert eure Freunde, schnappt euch eure Partycrew und macht euch bereit für eine legendäre Nacht! 😈🍻\n\nWER IST DABEI?! 🔥",
-    ticketLink: ""
-  },
-  {
     id: "2026-12-12-white-girl-music",
     title: "White Girl Music",
     date: "12.12.2026",
@@ -62,6 +50,18 @@ const UPCOMING_EVENTS = [
 ];
 
 const PAST_EVENTS = [
+  {
+    id: "2026-12-05-krampus",
+    title: "Fröschl-Exil-Revival",
+    date: "05.12.2026",
+    dateSort: "2026-12-05",
+    time: "21:00 Uhr",
+    dj: "DJ π",
+    tag: "Krampus",
+    poster: "events/20261205_krampus_event.webp",
+    description: "😈🔥 ER IST WIEDER HIER – KRAMPUS & DJ π IM ATRIUM CLUB! 🔥😈\n\nDer Krampus ist los und diesmal wird nicht nur erschreckt, sondern ordentlich gefeiert! 👹🪩\n\nAm Samstag, 05. Dezember, erwartet euch eine höllisch gute Partynacht mit heißen Sounds und jeder Menge Stimmung! 🔥\n\n🎧 DJ π sorgt für den richtigen Sound beim legendären FRÖSCHL – EXIL – REVIVAL! ❤️‍🔥\n\n📅 Samstag, 05.12.2026\n\n🕘 Ab 21:00 Uhr\n\n📍 Atrium Club – Neuer Markt 18, 3910 Zwettl\n\n🎟️ Abendkasse – BAR\n\n👹 Seid dabei, wenn der Krampus das Atrium übernimmt!\n\nMarkiert eure Freunde, schnappt euch eure Partycrew und macht euch bereit für eine legendäre Nacht! 😈🍻\n\nWER IST DABEI?! 🔥",
+    ticketLink: ""
+  },
   {
     id: "2026-11-28-disco-dance-night",
     title: "DISCO-DANCE NIGHT",
