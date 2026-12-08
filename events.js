@@ -36,6 +36,18 @@ const UPCOMING_EVENTS = [
     ticketLink: ""
   },
   {
+    id: "2026-12-19-future-generation",
+    title: "Future Generation",
+    date: "19.12.2026",
+    dateSort: "2026-12-19",
+    time: "18:00 Uhr",
+    dj: "DJ HIPP",
+    tag: "NEW WAVE",
+    poster: "events/20261219_future_generation.webp",
+    description: "🚀 FUTURE GENERATION – NO ALCOHOL. JUST VIBES. 🔥\n\nAm 19.12. wird das ATRIUM ZWETTL zum Hotspot für die nächste Generation! 💜🔊\n\nFreut euch auf fette Beats, coole Vibes und eine Nacht voller Energie – ganz ohne Alkohol, aber mit jeder Menge Party! 🪩✨\n\n🎧 DJ HIPP sorgt für den passenden Sound und bringt die Tanzfläche zum Beben!\n\n📅 Samstag, 19. Dezember 2026\n\n📍 ATRIUM CLUB – Zwettl, Neuer Markt 18\n\n⏰ 18:00 – 23:00 Uhr\n\n🎟️ Abendkassa: 5 €\n\n👥 Für alle von 12 bis 15 Jahren!\n\n⚠️ Kein Einlass unter 12 oder über 15 Jahren. Eltern sind in der Atrium Cafe herzlich willkommen.\n\n💥 Schnapp dir deine Freunde und sei dabei, wenn die FUTURE GENERATION das ATRIUM übernimmt!\n\nNO ALCOHOL. JUST VIBES. SEE YOU ON THE DANCEFLOOR! ❤️‍🔥",
+    ticketLink: ""
+  },
+  {
     id: "2026-12-26-christmas-night",
     title: "Christmas Night",
     date: "26.12.2026",
