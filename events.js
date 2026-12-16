@@ -46,6 +46,18 @@ const UPCOMING_EVENTS = [
     poster: "events/20261226_christmas_night.webp",
     description: "🎄 CHRISTMAS NIGHT im ATRIUM 🎅🔥\n\nWeihnachtsstimmung trifft auf fette Beats und eine unvergessliche Partynacht! 🪩🎶\n\nAm 26.12. feiern wir gemeinsam Weihnachten, aber statt gemütlich auf der Couch gibt's bei uns die volle Ladung Nightlife! ❤️‍🔥\n\n🍹 FREE DRINK für die ersten 50 Gäste bis 22:00 Uhr!\n\n🎧 Sound by MDP\n\n🔞 16+ | Einlass ab 21:00 Uhr\n\n🎟️ Abendkassa\n\n📍 ATRIUM Club - Neuer Markt 18, 3910 Zwettl\n\n✨ Gather your friends, dress up & celebrate Christmas with us!\n\nGOOD VIBES. ALL NIGHT LONG. 🔥",
     ticketLink: ""
+  },
+  {
+    id: "2027-01-05-apres-ski",
+    title: "Après-Ski",
+    date: "05.01.2027",
+    dateSort: "2027-01-05",
+    time: "21:00 Uhr",
+    dj: "Info folgt",
+    tag: "Après-Ski",
+    poster: "events/20270105_apres_ski.webp",
+    description: "Die Piste ruft – und wir holen das Après-Ski-Feeling direkt nach Zwettl! 🥳🍻\n\n📅 05. Jänner 2027\n\nFreu dich auf Après-Ski-Stimmung die ganze Nacht! 🔥\n\n🥽 SPECIAL-AKTION BIS 23 UHR:\n\nKomm mit Skibrille und sichere dir ein GRATIS SKIWASSER, oder kl. Bier! 🍹\n\n📍 Location: ATRIUM Cafe Bar & Club\n\n📌 Neuer Markt 18, 3910 Zwettl\n\n🕘 Einlass ab 21:00 Uhr\n\n🔞 Eintritt ab 16 Jahren\n\nAlso Skibrille auf, Freunde einpacken und ab auf die Tanzfläche! 🎿🔥\n\nWir sehen uns bei der APRÈS-SKI PARTY IN ZWETTL! 🍻❄️",
+    ticketLink: ""
   }
 ];
 
